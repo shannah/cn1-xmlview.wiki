@@ -1,0 +1,4 @@
+. Images `<img>`
+. Videos `<video>`
+. Carousels `<carousel>`
+. Paragraphs `<p>`
