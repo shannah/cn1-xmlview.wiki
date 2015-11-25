@@ -48,3 +48,7 @@ myXmlView.registerViewFactory("button", new ButtonView());
 Now, whenever the view encouters a `<button>` tag, it will render it as a button.
 
 NOTE:  This example skips the step of what to do with action events. I'll leave that as an exercise for the reader.
+
+== Learn More
+
+Check out the source for the https://github.com/shannah/cn1-xmlview/wiki/Supported-Tags[existing tags] and their view factories to get other ideas on how to implement your own tag support.
