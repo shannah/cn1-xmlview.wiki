@@ -1,11 +1,11 @@
 |===
 | Tag | View Factory
 
-| `<p>` | ParagraphView http://shannah.github.io/cn1-xmlview/javadoc/com/codename1/components/xmlview/ParagraphView.html[javadocs] https://github.com/shannah/cn1-xmlview/blob/master/src/com/codename1/components/xmlview/ParagraphView.java[Source]
+| `<p>` | ParagraphView http://shannah.github.io/cn1-xmlview/javadoc/com/codename1/components/xmlview/ParagraphView.html[javadocs], https://github.com/shannah/cn1-xmlview/blob/master/src/com/codename1/components/xmlview/ParagraphView.java[Source]
 
-| `<img>` | ImageView http://shannah.github.io/cn1-xmlview/javadoc/com/codename1/components/xmlview/ImageView.html[javadocs] https://github.com/shannah/cn1-xmlview/blob/master/src/com/codename1/components/xmlview/ImageView.java[Source]
+| `<img>` | ImageView http://shannah.github.io/cn1-xmlview/javadoc/com/codename1/components/xmlview/ImageView.html[javadocs], https://github.com/shannah/cn1-xmlview/blob/master/src/com/codename1/components/xmlview/ImageView.java[Source]
 
-| `<video>` | VideoView http://shannah.github.io/cn1-xmlview/javadoc/com/codename1/components/xmlview/VideoView.html[javadocs] https://github.com/shannah/cn1-xmlview/blob/master/src/com/codename1/components/xmlview/ImageView.java[Source]
+| `<video>` | VideoView http://shannah.github.io/cn1-xmlview/javadoc/com/codename1/components/xmlview/VideoView.html[javadocs], https://github.com/shannah/cn1-xmlview/blob/master/src/com/codename1/components/xmlview/ImageView.java[Source]
 
-| `<carousel>` | CarouselView https://github.com/shannah/cn1-xmlview/blob/master/src/com/codename1/components/xmlview/CarouselView.java[Source]
+| `<carousel>` | CarouselView http://shannah.github.io/cn1-xmlview/javadoc/com/codename1/components/xmlview/CarouselView.html[javadocs], https://github.com/shannah/cn1-xmlview/blob/master/src/com/codename1/components/xmlview/CarouselView.java[Source]
 |===
